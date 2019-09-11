@@ -18,7 +18,7 @@ B) **Form orthography** parameters:
 
 C) **Form location** parameters: 
 
-1. Form is in <form><orth> tag
+1. Form is in ``<form><orth>`` tag
 2. Form is directly in <form> tag
 3. Form is additionally in <oRef> tag (multiword) 
 
