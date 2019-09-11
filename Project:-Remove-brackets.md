@@ -19,19 +19,18 @@ B) **Form orthography** parameters:
 C) **Form location** parameters: 
 
 1. Form is in ``<form><orth>`` tag
-2. Form is directly in <form> tag
-3. Form is additionally in <oRef> tag (multiword) 
+2. Form is directly in ``<form>`` tag
+3. Form is additionally in ``<oRef>`` tag (multiword) 
 
 **Procedure (general):** 
-- We decided not to remove the forms with brackets (in case someone used their CFs already), but add a label "obsolete" to them plus a pointer to the new, non-bracket forms:  ```<lbl type="time">obsolete</lbl>, <ptr type = "substitutedBy" target="#CF XXX #CF XXX"/>```. This 
+- We decided not to remove the forms with brackets (in case someone used their CFs already), but add a label "obsolete" to them plus a pointer to the new, non-bracket forms:  ``<lbl type="time">obsolete</lbl>, <ptr type = "substitutedBy" target="#CF XXX #CF XXX"/>``. This 
 - The new forms get a pointer to the obsolete form. 
 
 **Procedure (detailed):** 
 
 1. Non-lemma (A2), non-bracket (B3) forms:
 - deepcopy the existing form
-- insert ```<lbl type="time">obsolete</lbl>``` in the existing form
-- insert ```<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>``` in the existing form 
-- insert <ptr> in the deepcopy pointing at the existing form
-- insert two copies of the deepcopy; these are the new forms 
-- 
+- insert ``<lbl type="time">obsolete</lbl>`` in the existing form
+- insert ``<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>`` in the existing form 
+- insert ``<ptr>`` in the deepcopy pointing at the existing form
+- insert two copies of the deepcopy - these are the new forms 
