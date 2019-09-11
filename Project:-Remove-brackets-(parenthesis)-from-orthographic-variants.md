@@ -12,9 +12,9 @@ There are the following parameters involved in this task:
 
 * 1.1. Bracket at word beginning and at word end: (ⲕⲱⲧϣ) (CF4355) 
 * 1.2. Bracket at word beginning but not at word end: (ⲉ)ⲣⲏⲃ (CF712)
-* 2.1. Bracket NOT at word beginning and preceded by NOT a white space: ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303), *(ⲑⲓϥⲓ) (CF2978), ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-) (CF3017), ⲉⲓ ((ⲛ)ⲛⲁϩⲣⲛ-) (CF3013) 
-* 2.2. Bracket NOT at word beginning and preceded by white space: 
+* 2.1. Bracket NOT at word beginning and preceded by white space: 
 ⲁⲗⲉ (ⲉϩⲣⲁⲓ), ϭⲓ (ⲙⲡ)ⲁⲓⲕ (CF111), ϫⲓ (ⲙⲡ)ⲟⲩⲟ(ⲉ)ⲓ (CF11856)
+* 2.2. Bracket NOT at word beginning and preceded by NOT a white space: ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303), *(ⲑⲓϥⲓ) (CF2978), ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-) (CF3017), ⲉⲓ ((ⲛ)ⲛⲁϩⲣⲛ-) (CF3013) 
 
 **B) Form type**: 
 
