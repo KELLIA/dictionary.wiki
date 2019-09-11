@@ -28,7 +28,7 @@ C) **Form location** parameters:
 
 **Procedure (detailed):** 
 
-1. Non-lemma (A2), non-bracket (B3) forms: 348 forms [see the list](https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-non-bracket-(B3)-forms) 
+1. Non-lemma (A2), non-bracket (B3) forms: [348 forms] (https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-non-bracket-(B3)-forms) 
 - deepcopy the existing form
 - insert ``<lbl type="time">obsolete</lbl>`` and ``<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>`` in the existing form 
 - insert ``<ptr>`` in the deepcopy pointing at the existing form
