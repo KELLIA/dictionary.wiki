@@ -28,11 +28,13 @@ C) **Form location** parameters:
 
 **Procedure (detailed):** 
 
-1. Non-lemma (A2), non-whitespace (B3) forms: [348 forms](https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-non-whitespace-(B3)-forms)
+P1. Non-lemma (A2), non-whitespace (B3) forms: [348 forms](https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-non-whitespace-(B3)-forms)
 - insert ``<lbl type="time">obsolete</lbl>`` and ``<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>`` in the existing form 
 - insert ``<ptr>`` in the deepcopy pointing at the existing form
 - insert a new orthographic value in the 1st copy of the deepcopy (ex. ⲁⲙⲏ(ⲉ)ⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
 - insert a new orthographic value in the 2nd copy of the deepcopy (ex. ⲁⲙⲏⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
 - insert both copies. 
-- proofread the old and new forms.  
-- CFs of the new forms and ``<ptr>`` to them will be inserted later
+
+P2. 
+- insert CFs of the new forms and ``<ptr>`` to them (from the obsolete form) 
+- proofread the results of P1 and P2  
