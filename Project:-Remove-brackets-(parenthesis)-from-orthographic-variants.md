@@ -1,4 +1,4 @@
-Brackets currently have multiple semantics: 
+Brackets currently have different semantics: 
 
 1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
