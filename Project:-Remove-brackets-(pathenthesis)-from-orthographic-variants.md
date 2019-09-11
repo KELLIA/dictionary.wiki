@@ -35,3 +35,4 @@ C) **Form location** parameters:
 - insert a new orthographic value in the 2nd copy of the deepcopy (ex. ⲁⲙⲏⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
 - insert both copies. 
 - proofread the old and new forms.  
+- CFs of the new forms and ``<ptr>`` to them will be inserted later
