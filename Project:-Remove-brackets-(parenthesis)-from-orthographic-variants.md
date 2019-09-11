@@ -33,12 +33,12 @@ There are the following parameters involved in this task:
 
 **Procedure (detailed):** 
 
-A1.1: Bracket at word beginning and at word end: [(42 cases)](https://github.com/KELLIA/dictionary/wiki/A1.1:-Bracket-at-word-beginning-and-at-word-end)
+A1.1: Bracket at word beginning and at word end: [42 cases](https://github.com/KELLIA/dictionary/wiki/A1.1:-Bracket-at-word-beginning-and-at-word-end)
 
 A1.2. Bracket at word beginning but not at word end: [37 cases](https://github.com/KELLIA/dictionary/wiki/A1.2.-Bracket-at-word-beginning-but-not-at-word-end)
 
 
-P1. Non-lemma (A2), non-whitespace (B3) forms: [348 forms](https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-non-whitespace-(B3)-forms)
+P1. Non-lemma (A2), non-whitespace (B3) forms: [348 cases](https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-non-whitespace-(B3)-forms)
 - insert ``<lbl type="time">obsolete</lbl>`` and ``<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>`` in the existing form 
 - insert ``<ptr>`` in the deepcopy pointing at the existing form
 - insert a new orthographic value in the 1st copy of the deepcopy (ex. ⲁⲙⲏ(ⲉ)ⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
