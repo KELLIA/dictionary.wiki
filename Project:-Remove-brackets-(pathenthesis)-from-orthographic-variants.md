@@ -1,11 +1,14 @@
-Brackets currently have double semantics: 
+Brackets currently have multiple semantics: 
 
 1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
+3) They mark hypothetical st. absolutus of words attested in st. (pro)nominalis only: (ϩⲱϥⲧ) CF16097 for ϩⲉϥⲧ=, ϩⲟϥⲧ- 
 
-We intend to remove 1) splitting it into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. 
+We want to disambiguate 1) into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. 2) remains unchanged, while 3) gets new marking with Asterisk: *ϩⲱϥⲧ 
 
-A) **Form orthography** parameters: 
+There are the following parameters involved in this task: 
+
+A) **Form spelling**  
 
 * 1.1. Bracket at word beginning and word end: (ⲕⲱⲧϣ) (CF4355) 
 * 1.2. Bracket at word beginning but not at word end: (ⲉ)ⲣⲏⲃ (CF712)
@@ -14,12 +17,12 @@ A) **Form orthography** parameters:
 * 2.2. Bracket NOT at word beginning and preceded by white space: 
 ⲁⲗⲉ (ⲉϩⲣⲁⲓ), ϭⲓ (ⲙⲡ)ⲁⲓⲕ (CF111), ϫⲓ (ⲙⲡ)ⲟⲩⲟ(ⲉ)ⲓ (CF11856)
 
-B) **Form type** parameters: 
+B) **Form type**: 
 
 1. Form is lemma-form (`<form type="lemma">`)
 2. Form is NOT a lemma-form (`<form>`)
 
-C) **Form location** parameters: 
+C) **Form location** (in XML tree): 
 
 1. Form is in ``<form><orth>`` tag
 2. Form is directly in ``<form>`` tag
