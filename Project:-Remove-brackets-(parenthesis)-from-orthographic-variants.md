@@ -2,7 +2,7 @@ Brackets currently have different semantics:
 
 1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
-3) They mark hypothetical st. absolutus of words attested in st. (pro)nominalis only: (ϩⲱϥⲧ) CF16097 for ϩⲉϥⲧ=, ϩⲟϥⲧ- 
+3) They mark a hypothetical st. absolutus of words attested in st. (pro)nominalis only: (ϩⲱϥⲧ) CF16097 for ϩⲉϥⲧ=, ϩⲟϥⲧ- 
 
 We want to disambiguate 1) into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. 2) remains unchanged, while 3) gets new marking with asterisk: *ϩⲱϥⲧ 
 
