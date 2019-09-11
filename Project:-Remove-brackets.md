@@ -28,7 +28,7 @@ C) **Form location** parameters:
 
 **Procedure (detailed):** 
 
-1. Non-lemma (A2), non-bracket (B3) forms (348 total):
+1. Non-lemma (A2), non-bracket (B3) forms: 348 total
 - deepcopy the existing form
 - insert ``<lbl type="time">obsolete</lbl>`` in the existing form
 - insert ``<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>`` in the existing form 
