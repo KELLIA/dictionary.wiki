@@ -7,14 +7,14 @@ We intend to remove 1) splitting it into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁ�
 
 A) **Form type** parameters: 
 
-1. Form is lemma-form
-2. Form is NOT a lemma-form
+1. Form is lemma-form (`<form type="lemma">`)
+2. Form is NOT a lemma-form (`<form>`)
 
 B) **Form orthography** parameters: 
 
-1. Bracket preceded by whitespace at word beginning.
-2. Bracket preceded by whitespace NOT at word beginning.
-3. Bracket preceded by NOT a whitespace
+1. Bracket preceded by whitespace at word beginning: (ⲉ)ⲣⲏⲃ (CF712)
+2. Bracket preceded by whitespace NOT at word beginning: ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144), ϭⲓ (ⲙⲡ)ⲁⲓⲕ (CF111), 
+3. Bracket preceded by NOT a whitespace: ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303)
 
 C) **Form location** parameters: 
 
@@ -38,3 +38,7 @@ P1. Non-lemma (A2), non-whitespace (B3) forms: [348 forms](https://github.com/KE
 P2. 
 - insert CFs of the new forms and ``<ptr>`` to them (from the obsolete form) 
 - proofread the results of P1 and P2  
+
+P3. Non-lemma (A2), whitespace (B2) forms: [508 forms](https://github.com/KELLIA/dictionary/wiki/Non-lemma-(A2),-whitespace-(B2)-forms)
+- these should 
+
