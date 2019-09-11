@@ -12,7 +12,7 @@ There are the following parameters involved in this task:
 
 * 1.1. Bracket at word beginning and at word end, e.g. (ⲕⲱⲧϣ) (CF4355): [42 cases](https://github.com/KELLIA/dictionary/wiki/A1.1:-Bracket-at-word-beginning-and-at-word-end) 
 * 1.2. Bracket at word beginning but not at word end, e.g. (ⲉ)ⲣⲏⲃ (CF712): [37 cases](https://github.com/KELLIA/dictionary/wiki/A1.2.-Bracket-at-word-beginning-but-not-at-word-end)
-* 2.1. Bracket NOT at word beginning and preceded by white space, e.g. ϭⲓ (ⲙⲡ)ⲁⲓⲕ (CF111), ⲱⲛϣ (ⲛⲥⲁ)- (CF12983): 
+* 2.1. Bracket NOT at word beginning and preceded by white space, e.g. ϭⲓ (ⲙⲡ)ⲁⲓⲕ (CF111), ⲱⲛϣ (ⲛⲥⲁ)- (CF12983): [26 cases ](https://github.com/KELLIA/dictionary/wiki/2.1.-Bracket-NOT-at-word-beginning-and-preceded-by-white-space)
 
 * 2.2. Bracket NOT at word beginning and preceded by NOT a white space: ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303), *(ⲑⲓϥⲓ) (CF2978), ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-) (CF3017), ⲉⲓ ((ⲛ)ⲛⲁϩⲣⲛ-) (CF3013) 
 
