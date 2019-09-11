@@ -3,31 +3,30 @@ Brackets currently have double semantics:
 1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
 
-We want to remove 1) splitting it into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. 
+We intend to remove 1) splitting it into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. 
 
-
-A) Form type parameters: 
+A) **Form type** parameters: 
 
 1. Form is lemma-form
 2. Form is NOT a lemma-form
 
-B) Form orthographic parameters: 
+B) **Form orthography** parameters: 
 
 1. Bracket preceded by whitespace at word beginning.
 2. Bracket preceded by whitespace NOT at word beginning.
 3. Bracket preceded by NOT a whitespace
 
-C) Form location parameters: 
+C) **Form location** parameters: 
 
 1. Form is in <form><orth> tag
 2. Form is directly in <form> tag
 3. Form is additionally in <oRef> tag (multiword) 
 
-Procedure (general): 
+**Procedure (general):** 
 - We decided not to remove the forms with brackets (in case someone used their CFs already), but add a label "obsolete" to them plus a pointer to the new, non-bracket forms:  ```<lbl type="time">obsolete</lbl>, <ptr type = "substitutedBy" target="#CF XXX #CF XXX"/>```. This 
 - The new forms get a pointer to the obsolete form. 
 
-Procedure (detailed): 
+**Procedure (detailed):** 
 
 1. Non-lemma (A2), non-bracket (B3) forms:
 - deepcopy the existing form
