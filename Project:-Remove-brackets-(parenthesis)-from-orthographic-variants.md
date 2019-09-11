@@ -8,7 +8,7 @@ We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓ
 
 There are the following parameters involved in this task: 
 
-**A) Position of the bracket**  
+**A) Position of the brackets**  
 
 * 1.1. Bracket is at word beginning and at word end, e.g. (ⲕⲱⲧϣ) (CF4355): [42 cases](https://github.com/KELLIA/dictionary/wiki/A1.1:-Bracket-at-word-beginning-and-at-word-end) 
 * 1.2. Bracket is at word beginning but not at word end, e.g. (ⲉ)ⲣⲏⲃ (CF712): [37 cases](https://github.com/KELLIA/dictionary/wiki/A1.2.-Bracket-at-word-beginning-but-not-at-word-end)
