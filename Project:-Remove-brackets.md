@@ -28,9 +28,12 @@ C) **Form location** parameters:
 
 **Procedure (detailed):** 
 
-1. Non-lemma (A2), non-bracket (B3) forms:
+1. Non-lemma (A2), non-bracket (B3) forms (348 total):
 - deepcopy the existing form
 - insert ``<lbl type="time">obsolete</lbl>`` in the existing form
 - insert ``<ptr type = "substitutedBy" target="#CF_newform1 #CF_newform2"/>`` in the existing form 
 - insert ``<ptr>`` in the deepcopy pointing at the existing form
-- insert two copies of the deepcopy - these are the new forms 
+- insert a new orthographic value in the 1st copy of the deepcopy (ex. ⲁⲙⲏ(ⲉ)ⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
+- insert a new orthographic value in the 2nd copy of the deepcopy (ex. ⲁⲙⲏⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
+- insert both copies. 
+- proofread the old and new forms.  
