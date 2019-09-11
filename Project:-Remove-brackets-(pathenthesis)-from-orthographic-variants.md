@@ -35,7 +35,7 @@ P1. Non-lemma (A2), non-whitespace (B3) forms: [348 forms](https://github.com/KE
 - insert a new orthographic value in the 2nd copy of the deepcopy (ex. ⲁⲙⲏⲓⲛ -> ⲁⲙⲏⲉⲓⲛ)
 - insert both copies. 
 
-P2. 
+P2. Debug P1
 - insert CFs of the new forms and ``<ptr>`` to them (from the obsolete form) 
 - proofread the results of P1 and P2  
 
