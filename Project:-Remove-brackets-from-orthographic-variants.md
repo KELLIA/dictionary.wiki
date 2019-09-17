@@ -30,7 +30,9 @@ There are the following parameters involved in this task, which require differen
 - We decided not to remove the forms with brackets (in case someone used their CFs already), but to add the label "obsolete" to them plus a pointer to the new, non-bracket forms:  ``<lbl type="time">obsolete</lbl>, <ptr type = "substitutedBy" target="#CF_XXX #CF_XXX"/>``.
 - The new forms get a pointer to the obsolete form. 
 
+**Procedure (detailed):**
 
+[Table](https://drive.google.com/file/d/13Z79nEOrw2epIRRwCr-Ib8BWY8lPsbCs/view?usp=sharing)
 
 
 
