@@ -17,7 +17,7 @@ There are the following parameters involved in this task, which require a differ
 
 **B) Form type**: 
 
-*  Form is lemma-form (`<form type="lemma">`): the old form should be deleted and substituted with the new form (short variant, i.e. "xxx" of "(y)xxx"); CF remains unchanged. 
+*  Form is a lemma-form (`<form type="lemma">`): the old form should be deleted and substituted with the new form (short variant, i.e. "xxx" of "(y)xxx"); CF remains unchanged. 
 *  Form is NOT a lemma-form (`<form>`): old form gets tag "obsolete" (is NOT deleted); two new forms are inserted with pointers to the old form. 
 
 **C) Form location** (in XML tree): 
