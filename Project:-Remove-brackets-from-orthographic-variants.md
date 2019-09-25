@@ -28,7 +28,7 @@ There are the following parameters involved in this task, which require differen
 
 **D) Collocated expressions**  
 
-*  If substitution takes place in collocated expression (e.g. ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-)) the form should also be correctly rendered in tag ``<gram type="collocPrep">ϩⲁ(ϩ)ⲧⲛ-</gram>`` -> ``<gram type="collocPrep">ϩⲁϩⲧⲛ-</gram>``
+*  If substitution takes place in collocated expression (e.g. ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-)) the new form should also be correctly rendered in tag ``<gram type="collocPrep">ϩⲁ(ϩ)ⲧⲛ-</gram>`` -> ``<gram type="collocPrep">ϩⲁϩⲧⲛ-</gram>``
 
 
 **Procedure (general):** 
