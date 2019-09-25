@@ -17,18 +17,18 @@ There are the following parameters involved in this task, which require differen
 
 **B) Form type**: 
 
-1. Form is lemma-form (`<form type="lemma">`): the old form deleted and substituted with the new form (short variant, i.e. "xxx" of "(y)xxx"); CF remains unchanged. 
-2. Form is NOT a lemma-form (`<form>`): old form gets tag "obsolete" (is not deleted); two new forms are inserted with pointers to the old form. 
+*  Form is lemma-form (`<form type="lemma">`): the old form should be deleted and substituted with the new form (short variant, i.e. "xxx" of "(y)xxx"); CF remains unchanged. 
+*  Form is NOT a lemma-form (`<form>`): old form gets tag "obsolete" (is NOT deleted); two new forms are inserted with pointers to the old form. 
 
 **C) Form location** (in XML tree): 
 
-1. Form is in ``<form><orth>`` tag
-2. Form is directly in ``<form>`` tag
-3. Form is additionally in ``<oRef>`` tag (multiword) 
+*  Form is in ``<form><orth>`` tag
+*  Form is directly in ``<form>`` tag
+*  Form is additionally in ``<oRef>`` tag (multiword) 
 
 **D) Collocated expressions**  
 
-1. If substitution takes place in collocated expression (e.g. ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-)) the form should also be correctly rendered in tag ``<gram type="collocPrep">ϩⲁ(ϩ)ⲧⲛ-</gram>`` -> ``<gram type="collocPrep">ϩⲁϩⲧⲛ-</gram>``
+*  If substitution takes place in collocated expression (e.g. ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-)) the form should also be correctly rendered in tag ``<gram type="collocPrep">ϩⲁ(ϩ)ⲧⲛ-</gram>`` -> ``<gram type="collocPrep">ϩⲁϩⲧⲛ-</gram>``
 
 
 **Procedure (general):** 
