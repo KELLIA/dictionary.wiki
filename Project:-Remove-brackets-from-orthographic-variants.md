@@ -26,6 +26,11 @@ There are the following parameters involved in this task, which require differen
 2. Form is directly in ``<form>`` tag
 3. Form is additionally in ``<oRef>`` tag (multiword) 
 
+**D) Collocated expressions**  
+
+1. If substitution takes place in collocated expression (e.g. ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-)) the form should also be correctly rendered in tag ``<gram type="collocPrep">ϩⲁ(ϩ)ⲧⲛ-</gram>`` -> ``<gram type="collocPrep">ϩⲁϩⲧⲛ-</gram>``
+
+
 **Procedure (general):** 
 - We decided not to remove the forms with brackets (in case someone used their CFs already), but to add the label "obsolete" to them plus a pointer to the new, non-bracket forms:  ``<lbl type="time">obsolete</lbl>, <ptr type = "substitutedBy" target="#CF_XXX #CF_XXX"/>``.
 - The new forms get a pointer to the obsolete form. 
