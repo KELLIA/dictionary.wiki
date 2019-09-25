@@ -18,7 +18,7 @@ There are the following parameters involved in this task, which require differen
 **B) Form type**: 
 
 1. Form is lemma-form (`<form type="lemma">`): the old form deleted and substituted with the new form, CF remains unchanged. 
-2. Form is NOT a lemma-form (`<form>`): old form gets tag "absolete" (is not deleted); two new forms are inserted with pointers to the old form. 
+2. Form is NOT a lemma-form (`<form>`): old form gets tag "obsolete" (is not deleted); two new forms are inserted with pointers to the old form. 
 
 **C) Form location** (in XML tree): 
 
