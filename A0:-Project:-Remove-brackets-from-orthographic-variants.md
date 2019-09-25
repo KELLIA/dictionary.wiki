@@ -32,7 +32,7 @@ There are the following parameters involved in this task, which require a differ
 
 
 **Procedure (general):** 
-- If the form is a lemma-form (<form type="lemma">): the old form should be deleted and substituted with the new form (short variant, i.e. "xxx" of "(y)xxx"); CF remains unchanged.
+- If the form is a lemma-form (``<form type="lemma">``): the old form should be deleted and substituted with the new form (short variant, i.e. "xxx" of "(y)xxx"); CF remains unchanged.
 - If the form is not a lemma-form: we decided not to remove the forms with brackets (for the case someone used their CFs already), but to add the label "obsolete" to them plus a pointer to the new, non-bracket forms:  ``<lbl type="time">obsolete</lbl>, <ptr type = "substitutedBy" target="#CF_XXX #CF_XXX"/>``.
 - The new forms get new CFs and a pointer to the obsolete form.
 - The obsolete form gets a pointer to the new forms. 
