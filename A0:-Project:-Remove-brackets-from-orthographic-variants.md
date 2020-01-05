@@ -1,6 +1,6 @@
 Brackets currently have different semantics: 
 
-1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303)
+1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303), ⲡⲟⲟⲩ (ⲡϩⲟⲟⲩ) (CF15990)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
 3) They mark a hypothetical st. absolutus of words attested in bound form only: (ϩⲱϥⲧ) CF16097 for ϩⲉϥⲧ=, ϩⲟϥⲧ- 
 
