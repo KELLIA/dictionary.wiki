@@ -6,7 +6,7 @@ Brackets currently have different semantics:
 
 We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. No.2 remains unchanged, while No.3 gets new marking with asterisk: *ϩⲱϥⲧ 
 
-There are the following parameters involved in this task, which require a differentiated approach: 
+There are the following parameters involved in this task: 
 
 **A) Position of the brackets**  
 
