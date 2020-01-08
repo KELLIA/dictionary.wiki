@@ -4,7 +4,7 @@ Brackets currently have different semantics:
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
 3) They mark a hypothetical st. absolutus of words attested in bound form only: (ϩⲱϥⲧ) CF16097 for ϩⲉϥⲧ=, ϩⲟϥⲧ- 
 
-We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. No.2 remains unchanged, while No.3 gets new marking with asterisk: *ϩⲱϥⲧ 
+We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. No.2 remains unchanged, while No.3 gets new marking with an asterisk: *ϩⲱϥⲧ 
 
 There are the following parameters involved in this task: 
 
