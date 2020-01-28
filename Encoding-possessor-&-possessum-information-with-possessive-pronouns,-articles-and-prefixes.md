@@ -15,7 +15,7 @@
 | ⲧⲉ⸗  None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| ---  |---|
 | ⲧⲁ- C4005|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|---|
 | ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|---|
-| Possessive Prefix |---| ---  |--- |
+| P**ossessive Prefixes** |---| ---  |--- |
 | ⲛⲁ- C2354 |`<gramGrp><pos>Possessivpräfix</pos><number>pl.</number></gramGrp>`|  --- |---|
 | ⲡⲁ- C2785 |`<gramGrp><pos>Possessivpräfix</pos><gen>m.</gen><number>sg.</number></gramGrp>`|  --- |---|
 | ⲧⲁ- C4006 |`<gramGrp><pos>Possessivpräfix</pos><gen>f.</gen><number>sg.</number></gramGrp>`|  --- |---|
