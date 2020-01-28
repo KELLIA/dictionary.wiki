@@ -1,11 +1,11 @@
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
 | --- |(pos, number, gender) |(pos, _person_, number, gender) |--- |
-| Possessive Pronoun |---| ---  |--- |
+| **Possessive Pronouns** |---| ---  |--- |
 | ⲛⲟⲩ⸗ C2394 |`<gramGrp><pos>Poss. Pron.</pos><number>pl.</number></gramGrp>`| ---   |---|
 | ⲡⲱ⸗ C2798 |`<gramGrp><pos>Poss.Pron.</pos><gen>m.</gen><number>sg.</number></gramGrp>`| ---   |---|
 | ⲧⲱ⸗ C4073 |`<gramGrp><pos>Poss. Pron.</pos><gen>f.</gen><number>sg.</number></gramGrp>`| ---   |---|
-| Possessive article |---| ---  |--- |
+| **Possessive articles** |---| ---  |--- |
 | ⲛⲉ⸗ C2384 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| ---   |---|
 | ⲛⲁ- C2353 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`   |---|
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |---|
