@@ -3,7 +3,9 @@ There are three types of possessives in CCL:
 * Possessive articles (e.g. ⲡⲉ⸗)
 * Possessive prefixes (e.g. ⲡⲁ-)
 
-The forms of possessive articles include so-called **portmanteau** forms, where one indivisible form corresponds to what normally constitutes two categories, i.e. possessive prefix, designating the possessum, and possessive suffix, designating the possessor, : 
+(These are not differentiated by Coptic Scriptorium and all tagged as PPOS)  
+
+Possessive articles include so-called **portmanteau** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessum, and possessive suffix, designating the possessor, : 
 
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
@@ -16,8 +18,13 @@ The forms of possessive articles include so-called **portmanteau** forms, where 
 | 2 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲧⲛ |--------- |
 | 3 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲩ |--------- |
 
-These are not differentiated by Coptic Scriptorium and tagged as PPOS.  
+To encode both types of grammatical information we decided to create nested `<gramGrp>` tags: 
+`<gramGrp>`
+`<gramGrp>Possessum</gramGrp>`
+`<gramGrp>Possessor</gramGrp>`
+`</gramGrp>`
 
+as follows:
 
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
