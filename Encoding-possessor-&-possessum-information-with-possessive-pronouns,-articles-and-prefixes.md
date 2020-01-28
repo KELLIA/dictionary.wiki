@@ -1,3 +1,18 @@
+There are three types of possessives in CCL: 
+* Possessive pronouns (e.g. ⲡⲱ⸗)
+* Possessive articles (e.g. ⲡⲉ⸗)
+* Possessive prefixes (e.g. ⲡⲁ-)
+
+The forms of possessive articles include so-called **portmanteau** forms, where one indivisible form corresponds to what normally constitutes two categories, i.e. possessive prefix, designating the possessum, and possessive suffix, designating the possessor, e.g.: 
+
+| ...  | Possessum | Possessor |... |
+| --- |--- |--- |--------- |
+| --- |--- |--- |--------- | 
+
+
+These are not differentiated by Coptic Scriptorium and tagged as PPOS.  
+
+
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
