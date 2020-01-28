@@ -7,8 +7,14 @@ The forms of possessive articles include so-called **portmanteau** forms, where 
 
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
-| --- |--- |--- |--------- | 
-
+| 1sg. |ⲡⲁ-/ⲧⲁ-/ⲛⲁ |ⲡⲁ-/ⲧⲁ-/ⲛⲁ |--------- | 
+| 2sg. m |--- |--- |--------- | 
+| --- |--- |--- |--------- |
+| --- |--- |--- |--------- |
+| --- |--- |--- |--------- |
+| --- |--- |--- |--------- |
+| --- |--- |--- |--------- |
+| --- |--- |--- |--------- |
 
 These are not differentiated by Coptic Scriptorium and tagged as PPOS.  
 
