@@ -1,6 +1,6 @@
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
-| --- |(pos, number, gender) |(pos, _person_, number, gender) |--- |
+| --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
 | **Possessive Pronouns** |---| ---  |--- |
 | ⲛⲟⲩ⸗ C2394 |`<gramGrp><pos>Poss. Pron.</pos><number>pl.</number></gramGrp>`| ---   |---|
 | ⲡⲱ⸗ C2798 |`<gramGrp><pos>Poss.Pron.</pos><gen>m.</gen><number>sg.</number></gramGrp>`| ---   |---|
