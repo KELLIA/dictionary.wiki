@@ -18,13 +18,12 @@ Possessive articles include so-called **portmanteau** forms, where one indivisib
 | 2 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲧⲛ |--------- |
 | 3 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲩ |--------- |
 
-To encode both types of grammatical information contained in ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- we decided to create nested `<gramGrp>` tags: 
+To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- we decided to create nested `<gramGrp>` tags: 
 `<gramGrp>`
 `<gramGrp>Possessum</gramGrp>`
 `<gramGrp>Possessor</gramGrp>`
 `</gramGrp>`
 
-as follows:
 
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
