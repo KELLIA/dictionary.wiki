@@ -5,9 +5,9 @@ There are three types of possessives in CCL:
 
 (These are not differentiated by Coptic Scriptorium, all are tagged as PPOS)  
 
-Possessive articles include so-called **portmanteau** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessum, and possessive suffix, designating the possessor: 
+Possessive articles include so-called **portmanteau** or **layered** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessed, and possessive suffix, designating the possessor. These are the 1 person sg. and 2 person sg. f.: 
 
-| ...  | Possessum prefix | Possessor suffix |... |
+| ...  | Possessed prefix | Possessor suffix |... |
 | --- |--- |--- |--------- |
 | **1 sg.** |**ⲡⲁ-/ⲧⲁ-/ⲛⲁ-** |**?** |--------- | 
 | 2 sg. m. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗ |⸗ⲕ |--------- | 
