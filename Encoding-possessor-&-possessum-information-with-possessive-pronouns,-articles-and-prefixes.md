@@ -30,6 +30,7 @@ B) Create additional values, containing [psor] suffix, which would refer to the 
 
 
 | ...  | NESTED | NESTED |[PSOR] |
+| --- |--- |--- |--------- |
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
