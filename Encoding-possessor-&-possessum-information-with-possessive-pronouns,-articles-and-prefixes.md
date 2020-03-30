@@ -34,6 +34,24 @@ B) Create additional values, containing [psor] suffix, which would refer to the 
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
+| **Possessive articles** |---| ---  |--- |
+| ⲛⲉ⸗ C2384 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| ---   |---|
+| ⲛⲁ- C2353 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`   |---|
+| ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |---|
+| ⲡⲉ⸗ C2786 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| ---   |---|
+| ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|---|
+| ⲡⲟⲩ- C2787 |`gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|---|
+| ⲧⲉ⸗  None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| ---  |---|
+| ⲧⲁ- C4005|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|---|
+| ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|---|
+
+Th encoding of other forms remains unchanged
+
+| ...  | NESTED | NESTED |[PSOR] |
+| --- |--- |--- |--------- |
+| ...  | Possessum | Possessor |... |
+| --- |--- |--- |--------- |
+| --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
 | **Possessive Pronouns** |---| ---  |--- |
 | ⲛⲟⲩ⸗ C2394 |`<gramGrp><pos>Poss. Pron.</pos><number>pl.</number></gramGrp>`| ---   |---|
 | ⲡⲱ⸗ C2798 |`<gramGrp><pos>Poss.Pron.</pos><gen>m.</gen><number>sg.</number></gramGrp>`| ---   |---|
@@ -51,4 +69,4 @@ B) Create additional values, containing [psor] suffix, which would refer to the 
 | **Possessive Prefixes** |---| ---  |--- |
 | ⲛⲁ- C2354 |`<gramGrp><pos>Possessivpräfix</pos><number>pl.</number></gramGrp>`|  --- |---|
 | ⲡⲁ- C2785 |`<gramGrp><pos>Possessivpräfix</pos><gen>m.</gen><number>sg.</number></gramGrp>`|  --- |---|
-| ⲧⲁ- C4006 |`<gramGrp><pos>Possessivpräfix</pos><gen>f.</gen><number>sg.</number></gramGrp>`|  --- |---|
+| ⲧⲁ- C4006 |`<gramGrp><pos>Possessivpräfix</pos><gen>f.</gen><number>sg.</number></gramGrp>`|  --- |---| 
