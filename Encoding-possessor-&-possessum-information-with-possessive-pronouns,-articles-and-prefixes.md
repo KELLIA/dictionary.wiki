@@ -20,14 +20,14 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 
 To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- two options have been suggested: 
 
-A) Create nested `<gramGrp>` tags: 
+* A) Create nested `<gramGrp>` tags: 
 `<gramGrp>`
 `<gramGrp>Possessum</gramGrp>`
 `<gramGrp>Possessor</gramGrp>`
 `</gramGrp>`
 (https://github.com/DARIAH-ERIC/lexicalresources/issues/78)
 
-B) Create additional values, containing [psor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[psor]</subc>, following the UD quidelines: https://universaldependencies.org/u/overview/feat-layers.html
+* B) Create additional values, containing [psor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[psor]</subc>, following the UD quidelines: https://universaldependencies.org/u/overview/feat-layers.html
 
 The table below shows both options:
 
