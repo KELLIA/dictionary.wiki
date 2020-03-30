@@ -44,7 +44,7 @@ The table below shows both options:
 | ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|
 
-Both solutions are unsatisfactory. Nested groups create siblings, the UD solution is difficult for the user to interprete. 
+Both solutions are unsatisfactory. Nested groups create siblings, the UD solution is difficult for the user to interpret. 
 
 Another option is to follow TEI LEX-0 guidelines and encode all grammatical information with <gram type="xxx"> tag. This would allow including possessor gender, number and person as follows: 
 
