@@ -32,7 +32,6 @@ B) Create additional values, containing [psor] suffix, which would refer to the 
 | ...  | NESTED | NESTED |[PSOR] |
 | --- |--- |--- |--------- |
 | ...  | Possessum | Possessor |... |
-| --- |--- |--- |--------- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
 | **Possessive articles** |---| ---  |--- |
 | ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|---|
