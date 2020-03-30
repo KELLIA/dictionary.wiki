@@ -34,7 +34,7 @@ B) Create additional values, containing [psor] suffix, which would refer to the 
 | ...  | Possessum | Possessor |... |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
 | **Possessive articles** |---| ---  |--- |
-| ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|---|
+| ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`|`<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`| `<pos>Possessivartikel</pos><gen>m.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|
 | ⲧⲁ- C4005|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|---|
 | ⲛⲁ- C2353 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`   |---|
 | ⲡⲟⲩ- C2787 |`gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|---|
