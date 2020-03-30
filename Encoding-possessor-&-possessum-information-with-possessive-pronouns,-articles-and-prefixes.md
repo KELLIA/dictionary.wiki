@@ -18,13 +18,18 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 | 2 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲧⲛ |--------- |
 | 3 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲩ |--------- |
 
-To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- we decided to create nested `<gramGrp>` tags: 
+To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- two options have been suggested: 
+
+A) Create nested `<gramGrp>` tags: 
 `<gramGrp>`
 `<gramGrp>Possessum</gramGrp>`
 `<gramGrp>Possessor</gramGrp>`
 `</gramGrp>`
 
+B) Create additional values, containing [psor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[psor]</subc>. The table below shows both options
 
+
+| ...  | NESTED | NESTED |[PSOR] |
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
