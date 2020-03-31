@@ -34,19 +34,17 @@ To encode both types of grammatical information contained in possessive articles
 The table below presents three options:
 
 
-| ...  | NESTED | NESTED |Combined [psor] |
-| --- |--- |--- |--------- |
-| ...  | Possessum | Possessor |... |
-| --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |
-| **Possessive articles** |---| ---  |--- |
-| ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`|`<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`| `<pos>Possessivartikel</pos><gen>m.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|
-| ⲧⲁ- C4005|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|
-| ⲛⲁ- C2353 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><subc>1. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|
-| ⲡⲟⲩ- C2787 |`gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>m.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|
-| ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|
-| ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|
-
-Both solutions are unsatisfactory. Nested groups create siblings, the UD solution is difficult for the user to interpret. 
+| ...  | (A) NESTED | (A) NESTED | (B) COMBINED [psor] |(C) RELEGATED | (C) RELEGATED |
+| --- |--- |--- |--------- |--- |--------- |
+| ...  | Possessed | Possessor |... |Possessed (in GramGrp)|Possessor (in Sense) |
+| --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |--- |--- |
+| **Possessive articles** |---| ---  |--- |--- |--- |
+| ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`|`<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`| `<pos>Possessivartikel</pos><gen>m.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|--- |--- |
+| ⲧⲁ- C4005|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|--- |--- |
+| ⲛⲁ- C2353 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><subc>1. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|--- |--- |
+| ⲡⲟⲩ- C2787 |`gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>m.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|--- |--- |
+| ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|--- |--- |
+| ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|--- |--- |
 
 Another option is to follow TEI LEX-0 guidelines and encode all grammatical information with <gram type="xxx"> tag. This would allow including possessor gender, number and person as follows: 
 
