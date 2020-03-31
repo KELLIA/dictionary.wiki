@@ -18,7 +18,7 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 | 2 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲧⲛ |--------- |
 | 3 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲩ |--------- |
 
-To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- two options have been suggested: 
+To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- three options are possible: 
 
 * A) Create nested `<gramGrp>` tags: 
 `<gramGrp>`
@@ -27,9 +27,11 @@ To encode both types of grammatical information contained in possessive articles
 `</gramGrp>`
 (https://github.com/DARIAH-ERIC/lexicalresources/issues/78)
 
-* B) Leave a single `<gramGrp>` tag, but create additional values, containing [psor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[psor]</subc>, following the UD quidelines: https://universaldependencies.org/u/overview/feat-layers.html
+* B) Leave a single `<gramGrp>` tag, but create additional values, containing [psor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[psor]</subc>. This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
 
-The table below shows both options:
+* C) Relegate the possessor information to the definition text.
+
+The table below presents three options:
 
 
 | ...  | NESTED | NESTED |Combined [psor] |
