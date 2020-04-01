@@ -46,7 +46,7 @@ The table below presents three options:
 | ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|--- |--- |
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>` |`<cit type="translation"><quote xml:lang="de">deine</quote><def xml:lang="de">Plural des Possessivartikels 2. pers. f.</def><quote xml:lang="en">your</quote><def xml:lang="en">plural of possessive article 2nd pers. f.</def><quote xml:lang="fr">tes</quote><def xml:lang="fr">pluriel de l'article possessif de la 2ème pers. f.</def>`|
 
-Another option is to follow TEI LEX-0 guidelines and encode all grammatical information with <gram type="xxx"> tag. This would allow including possessor gender, number and person as follows: 
+Another option is to follow TEI LEX-0 guidelines and encode all grammatical information with `<gram type="xxx">` tag. This would allow including possessor gender, number and person as follows: 
 
 ```
 <gram type="pos">Possessivartikel</gram>
