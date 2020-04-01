@@ -27,7 +27,7 @@ To encode both types of grammatical information contained in possessive articles
 `</gramGrp>`
 (https://github.com/DARIAH-ERIC/lexicalresources/issues/78)
 
-* B) Leave a single `<gramGrp>` tag, but create additional values, containing [psor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[psor]</subc>. This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
+* B) Leave a single `<gramGrp>` tag, but create additional values, containing [possessor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[possessor]</subc>. This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
 
 * C) Relegate the possessor information to the definition text.
 
