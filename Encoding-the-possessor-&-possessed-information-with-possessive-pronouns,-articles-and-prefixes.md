@@ -48,13 +48,14 @@ The table below presents three options:
 
 Another option is to follow TEI LEX-0 guidelines and encode all grammatical information with <gram type="xxx"> tag. This would allow including possessor gender, number and person as follows: 
 
+```
 <gram type="pos">Possessivartikel</gram>
 <gram type="gen">m.</gram>
 <gram type="gen[psor]">f.</gram>
 <gram type="number">sg.</gram>
 <gram type="number[psor]">sg.</gram>
 <gram type="person[psor]">2. Pers.</gram>
-
+```
 ===============================================================================
 
 The encoding of other possessives remains unchanged
