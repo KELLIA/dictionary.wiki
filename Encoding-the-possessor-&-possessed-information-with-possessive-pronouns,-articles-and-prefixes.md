@@ -47,7 +47,7 @@ The table below presents the four options:
 
 | ...  | (A) NESTED GramGrp | (A) NESTED GramGrp | (B) UD [psor]-suffix in GramGrp |(C) RELEGATED | (C) RELEGATED |(D) LEX-0 |
 | --- |--- |--- |--------- |--- |--------- |--- |
-| ...  | Possessed | Possessor |... |Possessed (in GramGrp)|Possessor (in Sense) |--- |
+| ...  | Possessed | Possessor |... |GramGrp: Possessed|Sense: Possessed & Possessor |--- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |--- |--- |--- |
 | **Possessive articles** |---| ---  |--- |--- |--- |--- |
 | ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`|`<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`| `<pos>Possessivartikel</pos><gen>m.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>` |`<cit type="translation"><quote>mein</quote><def>Possessivartikel; [possessed]: m. sg. [possessor]: 1 p. sg. </def></cit>`|`<gram type="gen">m.</gram><gram type="number">sg.</gram><gram type="person[psor]">1.</gram><gram type="number[psor]">sg.</gram>`|
