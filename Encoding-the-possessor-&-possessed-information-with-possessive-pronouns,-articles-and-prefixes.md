@@ -46,7 +46,7 @@ To encode both types of grammatical information contained in possessive articles
 The table below presents the four options:
 
 | ...  | (A) NESTED GramGrp | (A) NESTED GramGrp | (B) UD [psor]-suffix in GramGrp |(C) RELEGATED | (C) RELEGATED |(D) LEX-0 |
-| --- |--- |--- |--------- |--- |--------- |--- |--- |
+| --- |--- |--- |--------- |--- |--------- |--- |
 | ...  | Possessed | Possessor |... |Possessed (in GramGrp)|Possessor (in Sense) |--- |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |--- |--- |--- |
 | **Possessive articles** |---| ---  |--- |--- |--- |--- |
