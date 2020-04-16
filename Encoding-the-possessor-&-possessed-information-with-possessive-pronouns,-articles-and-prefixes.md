@@ -3,9 +3,7 @@ There are three types of possessives in CCL:
 * Possessive articles (e.g. ⲡⲉ⸗)
 * Possessive prefixes (e.g. ⲡⲁ-)
 
-(These are not differentiated by Coptic Scriptorium, all are tagged as PPOS)  
-
-Possessive articles include so-called **portmanteau** or **layered** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessed, and possessive suffix, designating the possessor. Layered are the 1 person sg. and 2 person sg. f.: 
+Possessive articles include so-called **portmanteau** or **layered** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessed item, and possessive suffix, designating the possessor. Layered are the 1 person sg. and 2 person sg. f.: 
 
 | ...  | Possessed prefix | Possessor suffix |... |
 | --- |--- |--- |--------- |
@@ -29,7 +27,7 @@ To encode both types of grammatical information contained in possessive articles
 
 * B) Leave a single `<gramGrp>` tag, but create additional values, containing [possessor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[possessor]</subc>. This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
 
-* C) Relegate the possessor information to the definition text.
+* C) Relegate the possessor information to the definition text in tag `<sense>`.
 
 * D) Encode all grammatical information with `<gram type="xxx">` tag. This corresponds to LEX-0 conventions and allows including possessor gender, number and person as follows: 
 
@@ -58,6 +56,7 @@ The table below presents the four options:
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>` |`<cit type="translation"><quote>deine</quote><def>Possessivartikel;[possessed]: pl. [possessor]: 2 p. f. sg. </def></cit>`|`<gram type="number">pl.</gram><gram type="person[psor]">2.</gram><gram type="gen[psor]">f.</gram><gram type="number[psor]">sg.</gram>`|
 
 ===============================================================================
+Option (A) creates confusion for parsers and disagrees with the TLA datamodel, where lemma allows one POS value only. Option B is not user friendly and also disagree with TLA, where single values for tags <gen>, <number>, <person> are allowed. For now (16.04.2020) the option (C) will be implemented. Potentially option (D) is desirable, but this needs remodeling the XML Schema.    
 
 The encoding of other possessives remains unchanged
 
