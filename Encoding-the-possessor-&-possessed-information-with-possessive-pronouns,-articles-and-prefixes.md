@@ -34,7 +34,7 @@ To encode both types of grammatical information contained in possessive articles
 The table below presents three options:
 
 
-| ...  | (A) NESTED | (A) NESTED | (B) COMBINED [psor] |(C) RELEGATED | (C) RELEGATED |
+| ...  | (A) NESTED | (A) NESTED | (B) Universal Dependencies [psor] |(C) RELEGATED | (C) RELEGATED |
 | --- |--- |--- |--------- |--- |--------- |
 | ...  | Possessed | Possessor |... |Possessed (in GramGrp)|Possessor (in Sense) |
 | --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |--- |--- |
