@@ -47,8 +47,8 @@ The table below presents the four options:
 
 | ...  | (A) NESTED GramGrp | (A) NESTED GramGrp | (B) UD  |(C) RELEGATED | (C) RELEGATED |(D) LEX-0 |
 | --- |--- |--- |--------- |--- |--------- |--- |
-| ...  | Possessed | Possessor |GramGrp: Values with [psor]-suffix  |GramGrp: Possessed|Sense: Possessed & Possessor |--- |
-| --- |(pos, number, gender)|(pos, _person_, number, gender)|--- |--- |--- |--- |
+| ...  | Possessed | Possessor | ... |...|...|...|
+| --- |POS, Gender, Number|POS, _Person_, Gender, Number)|GramGrp: Values with [psor]-suffix|GramGrp: Possessed|Sense: Possessed & Possessor|--- |
 | **Possessive articles** |---| ---  |--- |--- |--- |--- |
 | ⲡⲁ- C2784 |`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>`|`<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`| `<pos>Possessivartikel</pos><gen>m.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><gen>m.</gen><number>sg.</number></gramGrp>` |`<cit type="translation"><quote>mein</quote><def>Possessivartikel; [possessed]: m. sg. [possessor]: 1 p. sg. </def></cit>`|`<gram type="gen">m.</gram><gram type="number">sg.</gram><gram type="person[psor]">1.</gram><gram type="number[psor]">sg.</gram>`|
 | ⲧⲁ- C4005|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>1. Pers.</subc><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.</gen><subc>1. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`|`<cit type="translation"><quote>meine</quote><def>Possessivartikel; [possessed]: f. sg. [possessor]: 1 p. sg. </def></cit>`|`<gram type="gen">f.</gram><gram type="number">sg.</gram><gram type="person[psor]">1.</gram><gram type="number[psor]">sg.</gram>`|
