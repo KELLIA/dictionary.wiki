@@ -56,7 +56,8 @@ The table below presents the four options:
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>` |`<cit type="translation"><quote>deine</quote><def>Possessivartikel;[possessed]: pl. [possessor]: 2 p. f. sg. </def></cit>`|`<gram type="number">pl.</gram><gram type="person[psor]">2.</gram><gram type="gen[psor]">f.</gram><gram type="number[psor]">sg.</gram>`|
 
 ========
-Option (A) creates confusion for parsers and disagrees with the TLA datamodel, where lemma allows one POS value only. Option B is not user friendly and also disagree with TLA, where single values for tags `<gen>`, `<number>`, `<person>` are allowed. For now (16.04.2020) the option (C) will be implemented. Potentially option (D) is desirable, but this needs remodeling the XML Schema.    
+
+Option (A) creates confusion for parsers and disagrees with the TLA datamodel, where lemma allows one POS value only. Option B is not user friendly and also disagree with TLA, where single values for tags `<gen>`, `<number>`, `<person>` are allowed. For now (CCL V 1.2) the option (C) will be implemented, with (D) in the comment section of the relevant lemmata. Option (D) will be implemented with the next update, a a part of the LEX-0 alignment: https://github.com/KELLIA/dictionary/projects/4   
 
 The encoding of other possessives remains unchanged
 
