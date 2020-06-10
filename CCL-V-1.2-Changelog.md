@@ -1,4 +1,4 @@
-| File   | Script |-----Changes-----------|Bug # |
+| File   | Script |------------------Changes-----------|Bug # |
 | --- |----- |--------- |--------- |
 | `XML/new_A_1.1.xml` |`A_1.1.py`| Task A1.1: (XXX) -> *XXX (https://github.com/KELLIA/dictionary/wiki/A1.1:-Bracket-at-word-beginning-and-at-word-end) |--- |
 | `XML/new_A_1.2.xml` |`A_1.2.py` |Task A 1.2: (y)xxx -> yxxx, xxx (https://github.com/KELLIA/dictionary/wiki/A1.2.-Bracket-at-word-beginning-but-not-at-word-end) |---|
