@@ -33,7 +33,7 @@ There are the following parameters involved in this task:
 
 **Procedure (general):** 
 - If the form is a lemma-form (``<form type="lemma">``): the old form should be deleted and substituted with the short variant of new form (i.e. "xxx" of "(y)xxx"); CF remains unchanged.
-- If the form is not a lemma-form: the old form is NOT deleted for the case someone used its CF already; the status "deprecated" is added to it plus a pointer to the new, non-bracket forms: ``<form xml:id="CF75" status="deprecated" corresp="CF_newform1 CF_newform2">``. Two new non-bracket forms are created (e.g. ⲃⲁϫ(ⲏ)ⲓⲛⲓ ->	ⲃⲁϫⲏⲓⲛⲓ, ⲃⲁϫⲓⲛⲓ) with the status "added" and the reference to the old form ``<form status="added" corresp="CF75">``. The new forms get new IDs. 
+- If the form is not a lemma-form: the old form is NOT deleted for the case someone used its CF already; the status "deprecated" is added to it plus a pointer to the new, non-bracket forms: ``<form xml:id="CF75" status="deprecated" corresp="CF_newform1 CF_newform2">``. Two new non-bracket forms are created (e.g. ⲃⲁϫ(ⲏ)ⲓⲛⲓ ->	ⲃⲁϫⲏⲓⲛⲓ, ⲃⲁϫⲓⲛⲓ) with the status "added" and the reference to the old form ``<form status="added_V1.2" corresp="CF75">``. The new forms get new IDs. 
 - NOTE: the newly created form might exist already with a unique ID, i.e. ⲃⲁϫ(ⲏ)ⲓⲛⲓ ->	ⲃⲁϫⲏⲓⲛⲓ, ⲃⲁϫⲓⲛⲓ, but ⲃⲁϫⲓⲛⲓ is already present; (ⲛ)ⲧⲣⲟⲙⲡⲉ -> ⲛⲧⲣⲟⲙⲡⲉ, ⲧⲣⲟⲙⲡⲉ, but ⲧⲣⲟⲙⲡⲉ exists already . Or, alternatively, the disambiguation of (ⲁ)ⲙⲉϩⲓ (F) and (ⲉ)ⲙⲉϩⲓ (F) creates two ⲙⲉϩⲓ (F). In that case one of the new forms should be removed. 
 
 **Procedure (detailed):**
