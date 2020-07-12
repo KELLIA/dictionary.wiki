@@ -1,3 +1,10 @@
+# Overview
+* [Types of possessives in CCL and layered forms](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#types-of-possessives-in-ccl)
+* [Four options for rendering the grammatical information](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#four-option-for-rendering-the-grammatical-information)
+ 
+
+## Types of possessives in CCL and **layered** or **portmanteau** forms  
+
 There are three types of possessives in CCL: 
 * Possessive pronouns (e.g. ⲡⲱ⸗)
 * Possessive articles (e.g. ⲡⲉ⸗)
@@ -16,18 +23,57 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 | 2 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲧⲛ |--------- |
 | 3 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲩ |--------- |
 
+This causes potential problems for the correct encoding of the grammatical information: gender, number, person
+
+## Four options for rendering the grammatical information  
+
 To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- four options are possible: 
 
-* A) Create nested `<gramGrp>` tags: 
-`<gramGrp>`
-`<gramGrp>Possessum</gramGrp>`
-`<gramGrp>Possessor</gramGrp>`
-`</gramGrp>`
+* (A) Create nested `<gramGrp>` tags, which would separately render possessum and possessor information, e.g. ⲡⲁ- C2784: 
+
+```
+<gramGrp>
+<gramGrp>
+<pos>Possessivartikel</pos>
+<gen>m.</gen>
+<number>sg.</number>
+</gramGrp>
+<gramGrp>
+<pos>Suffixpronomen</pos>
+<subc>1. Pers.</subc>
+<number>sg.</number>
+</gramGrp>
+</gramGrp>
+
+```
 (https://github.com/DARIAH-ERIC/lexicalresources/issues/78)
 
-* B) Leave a single `<gramGrp>` tag, but create additional values, containing [possessor] suffix, which would refer to the grammatical categories of the possessor, e.g. <subc>1. Pers.[possessor]</subc>. This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
+* (B) Leave a single `<gramGrp>` tag, but create additional values, containing [possessor] suffix, which would refer to the grammatical categories of the possessor, e.g. 
 
-* C) Relegate the possessor information to the definition text in tag `<sense>`.
+```
+<gramGrp>
+<pos>Possessivartikel</pos>
+<gen>m.</gen>
+<subc>1. Pers.[psor]</subc>
+<number>sg.; sg.[psor]</number>
+</gramGrp>
+```
+
+This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
+
+* C) Relegate the possessor information to the definition text in tag `<sense>`, e.g.: 
+
+```
+<gramGrp>
+<pos>Possessivartikel</pos>
+<gen>m.</gen>
+<number>sg.</number>
+</gramGrp>
+<cit type="translation">
+<quote>mein</quote>
+<def>Possessivartikel; [possessed]: m. sg. [possessor]: 1 p. sg.</def>
+</cit>
+```
 
 * D) Encode all grammatical information with `<gram type="xxx">` tag. This corresponds to LEX-0 conventions and allows including possessor gender, number and person as follows: 
 
@@ -55,11 +101,14 @@ The table below presents the four options:
 | ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|`<pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number>` |`<cit type="translation"><quote>deine</quote><def>Possessivartikel; [possessed]: f. sg. [possessor]: 2 p. f. sg. </def></cit>` |`<gram type="gen">f.</gram><gram type="number">sg.</gram><gram type="person[psor]">2.</gram><gram type="gen[psor]">f.</gram><gram type="number[psor]">sg.</gram>`|
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>` |`<cit type="translation"><quote>deine</quote><def>Possessivartikel;[possessed]: pl. [possessor]: 2 p. f. sg. </def></cit>`|`<gram type="number">pl.</gram><gram type="person[psor]">2.</gram><gram type="gen[psor]">f.</gram><gram type="number[psor]">sg.</gram>`|
 
-========
+## Pros and contras  
 
-Option (A) creates confusion for parsers and disagrees with the TLA datamodel, where lemma allows one POS value only. Option B is not user friendly and also disagree with TLA, where single values for tags `<gen>`, `<number>`, `<person>` are allowed. For now (CCL V 1.2) the option (C) will be implemented, with (D) in the comment section of the relevant lemmata. Option (D) will be implemented with the next update, a a part of the LEX-0 alignment: https://github.com/KELLIA/dictionary/projects/4   
+- Option (A)(nested `<gramGrp>` tags) creates confusion for parsers and disagrees with the TLA data model, where lemma should have one POS value only. 
+- Option (B) (adding UD-like [psor] suffix to tag values), is in our opinion not user friendly and also disagrees with TLA, where a single value in tags `<gen>`, `<number>`, `<person>` is allowed. 
+- With V 1.2 the option (C) (relegating the possessor information to the definition text in tag `<sense>`) will be implemented.
+- Option (D) (putting gram info into LEX-0 like tags `<gram type="xxx">` will be implemented with the next update). For now we add them as comments in the relevant lemmata. 
 
-The encoding of other possessives remains unchanged
+The encoding of remaining possessives is unchanged:
 
 | ...  | Possessum | Possessor |... |
 | --- |--- |--- |--------- |
