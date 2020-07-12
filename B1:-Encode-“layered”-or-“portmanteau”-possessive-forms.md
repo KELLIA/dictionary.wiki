@@ -1,6 +1,6 @@
 # Overview
 * [1. Types of possessives in CCL and layered forms](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#types-of-possessives-in-ccl)
-* [2. Four options for rendering the grammatical information](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#four-option-for-rendering-the-grammatical-information)
+* [2. Four options for rendering the grammatical information of the layered forms](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#four-option-for-rendering-the-grammatical-information)
 * [3. Pros and contras](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#pros-and-contras)
  
 
@@ -26,7 +26,7 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 
 This causes potential problems for the correct encoding of the grammatical information: gender, number, person
 
-## 2. Four options for rendering the grammatical information  
+## 2. Four options for rendering the grammatical information of the layered forms 
 
 To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- four options are possible: 
 
