@@ -2,7 +2,7 @@
 
 * [1. Problem: parenthesis have different semantics ](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#brackets-currently-have-different-semantics)
 * [2. Four parameters involved ](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#there-are-the-following-parameters-involved-in-this-task)
-* [3. Requirement: automation, preservation of the old forms] (https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#procedure-general)
+* [3. Requirements: automation, preservation of the old forms](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#procedure-general)
 
 
 ## Parenthesis currently have different semantics: 
