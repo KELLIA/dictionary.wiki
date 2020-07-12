@@ -1,11 +1,11 @@
-# Document overview: 
+# Overview: 
 
 * [1. Problem: parenthesis have different semantics ](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#brackets-currently-have-different-semantics)
 * [2. Four parameters involved ](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#there-are-the-following-parameters-involved-in-this-task)
-* [3. Requirements: automation, preservation of the old forms](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#procedure-general)
+* [3. Requirements and procedure: automation, preservation of the old forms](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#procedure-general)
 
 
-## Parenthesis currently have different semantics: 
+## 1. Parenthesis currently have different semantics: 
 
 1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303), ⲡⲟⲟⲩ (ⲡϩⲟⲟⲩ) (CF15990)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
@@ -13,7 +13,7 @@
 
 We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓⲛ. No.2 remains unchanged, while No.3 gets new marking with an asterisk: *ϩⲱϥⲧ 
 
-## There are the following parameters involved in this task: 
+## 2. There are the following parameters involved in this task: 
 
 **A) Position of the brackets in the word**  
 
@@ -38,7 +38,7 @@ We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓ
 *  If substitution takes place in collocated expression (e.g. ⲉⲓ (ϩⲁ(ϩ)ⲧⲛ-)) the new form should also be correctly rendered in tag ``<gram type="collocPrep">ϩⲁ(ϩ)ⲧⲛ-</gram>`` -> ``<gram type="collocPrep">ϩⲁϩⲧⲛ-</gram>``
 
 
-## Procedure (general)
+## 3. Requirements and procedure (general)
 
 - Automated solution (Python) plus manual clean-up 
 - Requirement 1: preserve the obsolete forms, but mark them as “deprecated”.
@@ -52,7 +52,4 @@ We want to disambiguate No.1 into two forms: ⲁⲙⲏⲉⲓⲛ and ⲁⲙⲏⲓ
 - NOTE: the newly created form might exist already with a unique ID, i.e. ⲃⲁϫ(ⲏ)ⲓⲛⲓ ->	ⲃⲁϫⲏⲓⲛⲓ, ⲃⲁϫⲓⲛⲓ, but ⲃⲁϫⲓⲛⲓ is already present; (ⲛ)ⲧⲣⲟⲙⲡⲉ -> ⲛⲧⲣⲟⲙⲡⲉ, ⲧⲣⲟⲙⲡⲉ, but ⲧⲣⲟⲙⲡⲉ exists already . Or, alternatively, the disambiguation of (ⲁ)ⲙⲉϩⲓ (F) and (ⲉ)ⲙⲉϩⲓ (F) creates two ⲙⲉϩⲓ (F). In that case one of the new forms should be removed. 
 
 [Table](https://drive.google.com/file/d/13Z79nEOrw2epIRRwCr-Ib8BWY8lPsbCs/view?usp=sharing)
-
-
-
 
