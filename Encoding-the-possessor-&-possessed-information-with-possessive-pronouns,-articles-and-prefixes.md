@@ -1,9 +1,10 @@
 # Overview
-* [Types of possessives in CCL and layered forms](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#types-of-possessives-in-ccl)
-* [Four options for rendering the grammatical information](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#four-option-for-rendering-the-grammatical-information)
+* [1. Types of possessives in CCL and layered forms](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#types-of-possessives-in-ccl)
+* [2. Four options for rendering the grammatical information](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#four-option-for-rendering-the-grammatical-information)
+* [3. Pros and contras](https://github.com/KELLIA/dictionary/wiki/Encoding-the-possessor-%26-possessed-information-with-possessive-pronouns%2C-articles-and-prefixes/_edit#pros-and-contras)
  
 
-## Types of possessives in CCL and **layered** or **portmanteau** forms  
+## 1. Types of possessives in CCL and **layered** or **portmanteau** forms  
 
 There are three types of possessives in CCL: 
 * Possessive pronouns (e.g. ⲡⲱ⸗)
@@ -25,7 +26,7 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 
 This causes potential problems for the correct encoding of the grammatical information: gender, number, person
 
-## Four options for rendering the grammatical information  
+## 2. Four options for rendering the grammatical information  
 
 To encode both types of grammatical information contained in possessive articles ⲡⲁ-/ⲧⲁ-/ⲛⲁ-and ⲡⲟⲩ-/ⲧⲟⲩ-/ⲛⲟⲩ- four options are possible: 
 
@@ -101,7 +102,7 @@ The table below presents the four options:
 | ⲧⲟⲩ- None |`<gramGrp><pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`|`<pos>Possessivartikel</pos><gen>f.; f. [psor]</gen><subc>2. Pers.[psor]</subc><number>sg.; sg.[psor]</number>`|`<pos>Possessivartikel</pos><gen>f.</gen><number>sg.</number>` |`<cit type="translation"><quote>deine</quote><def>Possessivartikel; [possessed]: f. sg. [possessor]: 2 p. f. sg. </def></cit>` |`<gram type="gen">f.</gram><gram type="number">sg.</gram><gram type="person[psor]">2.</gram><gram type="gen[psor]">f.</gram><gram type="number[psor]">sg.</gram>`|
 | ⲛⲟⲩ- C2388 |`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>`| `<gramGrp><pos>Suffixpronomen</pos><subc>2. Pers.</subc><gen>f.</gen><number>sg.</number></gramGrp>`   |`<pos>Possessivartikel</pos><gen>f.[psor]</gen><subc>2. Pers.[psor]</subc><number>pl.; sg.[psor]</number>`|`<gramGrp><pos>Possessivartikel</pos><number>pl.</number></gramGrp>` |`<cit type="translation"><quote>deine</quote><def>Possessivartikel;[possessed]: pl. [possessor]: 2 p. f. sg. </def></cit>`|`<gram type="number">pl.</gram><gram type="person[psor]">2.</gram><gram type="gen[psor]">f.</gram><gram type="number[psor]">sg.</gram>`|
 
-## Pros and contras  
+## 3. Pros and contras  
 
 - Option (A)(nested `<gramGrp>` tags) creates confusion for parsers and disagrees with the TLA data model, where lemma should have one POS value only. 
 - Option (B) (adding UD-like [psor] suffix to tag values), is in our opinion not user friendly and also disagrees with TLA, where a single value in tags `<gen>`, `<number>`, `<person>` is allowed. 
