@@ -1,11 +1,15 @@
 # Overview: 
 
-* [1. Problem: parenthesis have different semantics ](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#brackets-currently-have-different-semantics)
+* [1. Problem description](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#brackets-currently-have-different-semantics)
 * [2. Four parameters involved ](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#there-are-the-following-parameters-involved-in-this-task)
 * [3. Requirements and procedure: automation, preservation of the old forms](https://github.com/KELLIA/dictionary/wiki/A0%3A-Project%3A-Remove-parenthesis-%28round-brackets%29-from-orthographic-variants/_edit#procedure-general)
 
 
-## 1. Parenthesis currently have different semantics: 
+## 1. Problem description: 
+
+* Parentheses cause problems in search queries ([#30](https://github.com/KELLIA/dictionary/issues/30), [#108](https://github.com/KELLIA/dictionary/issues/108))
+
+* Parentheses currently have different semantics: 
 
 1) They mark orthographic variants, e.g. ⲁⲙⲏ(ⲉ)ⲓⲛ (CF303), ⲡⲟⲟⲩ (ⲡϩⲟⲟⲩ) (CF15990)
 2) They mark collocated prepositions and adverbs, e.g. ⲁⲗⲉ (ⲉϩⲣⲁⲓ) (CF144)
