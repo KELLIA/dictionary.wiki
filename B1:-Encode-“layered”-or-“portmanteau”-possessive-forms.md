@@ -62,7 +62,7 @@ To encode both types of grammatical information contained in possessive articles
 
 This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
 
-* C) Relegate soem of the grammatical information to the definition text in tag `<sense>`, e.g.: 
+* C) Relegate some of the grammatical information to the definition text in tag `<sense>`, e.g.: 
 
 ```
 <gramGrp>
