@@ -11,7 +11,7 @@ There are three types of possessives in CCL:
 * Possessive articles (e.g. ⲡⲉ⸗)
 * Possessive prefixes (e.g. ⲡⲁ-)
 
-Possessive articles include so-called **portmanteau** or **layered** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessed item, and possessive suffix, designating the possessor. Layered are the 1 person sg. and 2 person sg. f.: 
+**Possessive articles** include so-called **portmanteau** or **layered** forms, where one indivisible form corresponds to what normally constitutes two categories - possessive prefix, designating the possessed item, and possessive suffix, designating the possessor. Layered are the 1 person sg. and 2 person sg. f.: 
 
 | ...  | Possessed prefix | Possessor suffix |... |
 | --- |--- |--- |--------- |
@@ -24,7 +24,7 @@ Possessive articles include so-called **portmanteau** or **layered** forms, wher
 | 2 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲧⲛ |--------- |
 | 3 pl. |ⲡⲉ⸗/ⲧⲉ⸗/ⲛⲉ⸗|⸗ⲩ |--------- |
 
-This causes potential problems for the correct encoding of the grammatical information: gender, number, person
+This causes potential problems for the correct encoding of the grammatical information: gender, number, person. See for example "Broken pointers and inconsistencies across entries" ([#97](https://github.com/KELLIA/dictionary/issues/97))
 
 ## 2. Four options for rendering the grammatical information of the layered forms 
 
@@ -62,7 +62,7 @@ To encode both types of grammatical information contained in possessive articles
 
 This follows the logic of universal dependencies: https://universaldependencies.org/u/overview/feat-layers.html
 
-* C) Relegate the possessor information to the definition text in tag `<sense>`, e.g.: 
+* C) Relegate soem of the grammatical information to the definition text in tag `<sense>`, e.g.: 
 
 ```
 <gramGrp>
@@ -70,10 +70,12 @@ This follows the logic of universal dependencies: https://universaldependencies.
 <gen>m.</gen>
 <number>sg.</number>
 </gramGrp>
+<sense>
 <cit type="translation">
 <quote>mein</quote>
-<def>Possessivartikel; [possessed]: m. sg. [possessor]: 1 p. sg.</def>
+<def>Possessivartikel; [possessed]: m. sg., [possessor]: 1 p. sg.</def>
 </cit>
+</sense>
 ```
 
 * D) Encode all grammatical information with `<gram type="xxx">` tag. This corresponds to LEX-0 conventions and allows including possessor gender, number and person as follows: 
